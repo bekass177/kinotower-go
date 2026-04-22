@@ -1,0 +1,142 @@
+{
+  "info": {
+    "name": "Kinotower API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Signup",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fio\": \"Ivanov Ivan\",\n  \"email\": \"ivanov@example.com\",\n  \"password\": \"asdf1234\"\n}"
+            },
+            "url": { "raw": "http://localhost:8080/api/v1/auth/signup" }
+          }
+        },
+        {
+          "name": "Signin",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"ivanov@example.com\",\n  \"password\": \"asdf1234\"\n}"
+            },
+            "url": { "raw": "http://localhost:8080/api/v1/auth/signin" }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Films",
+      "item": [
+        {
+          "name": "Get Films",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "http://localhost:8080/api/v1/films?page=1&size=5" }
+          }
+        },
+        {
+          "name": "Get Film by ID",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "http://localhost:8080/api/v1/films/1" }
+          }
+        },
+        {
+          "name": "Get Film Reviews",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "http://localhost:8080/api/v1/films/1/reviews" }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Categories",
+      "item": [
+        {
+          "name": "Get Categories",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "http://localhost:8080/api/v1/categories" }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Countries",
+      "item": [
+        {
+          "name": "Get Countries",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "http://localhost:8080/api/v1/countries" }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Genders",
+      "item": [
+        {
+          "name": "Get Genders",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "http://localhost:8080/api/v1/genders" }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "Add Review",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer <token>" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"film_id\": 1,\n  \"message\": \"Очень хороший фильм!\"\n}"
+            },
+            "url": { "raw": "http://localhost:8080/api/v1/users/1/reviews" }
+          }
+        },
+        {
+          "name": "Get Ratings",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer <token>" }
+            ],
+            "url": { "raw": "http://localhost:8080/api/v1/users/1/ratings" }
+          }
+        },
+        {
+          "name": "Add Rating",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer <token>" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"film_id\": 1,\n  \"ball\": 5\n}"
+            },
+            "url": { "raw": "http://localhost:8080/api/v1/users/1/ratings" }
+          }
+        }
+      ]
+    }
+  ]
+}
