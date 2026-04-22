@@ -1,0 +1,41 @@
+{"time":"2026-04-22T09:25:35.4100328+05:00","level":"INFO","msg":"HTTP Request","method":"GET","path":"/api/v1/films","status":200,"duration":0}
+{"time":"2026-04-22T09:25:51.4962983+05:00","level":"INFO","msg":"HTTP Request","method":"GET","path":"/api/v1/films","status":200,"duration":0}
+{"time":"2026-04-22T09:25:56.3606034+05:00","level":"INFO","msg":"HTTP Request","method":"GET","path":"/api/v1/films/1","status":404,"duration":0}
+INFO: 2026/04/22 10:32:40 main.go:69: Сервер запущен на порту 8080
+INFO: 2026/04/22 10:32:50 main.go:356: Список гендеров отправлен
+INFO: 2026/04/22 10:32:50 middleware.go:14: GET /api/v1/genders 200 200.1706ms
+INFO: 2026/04/22 10:33:00 main.go:356: Список гендеров отправлен
+INFO: 2026/04/22 10:33:00 middleware.go:14: GET /api/v1/genders 200 996.8µs
+INFO: 2026/04/22 10:33:07 main.go:303: Список стран отправлен
+INFO: 2026/04/22 10:33:07 middleware.go:14: GET /api/v1/countries 200 2.7531ms
+INFO: 2026/04/22 10:36:09 main.go:303: Список стран отправлен
+INFO: 2026/04/22 10:36:09 middleware.go:14: GET /api/v1/countries 200 1.4202ms
+INFO: 2026/04/22 10:53:33 main.go:73: Сервер запущен на порту 8080
+INFO: 2026/04/22 10:53:56 main.go:307: Список стран отправлен
+INFO: 2026/04/22 10:53:56 middleware.go:14: GET /api/v1/countries 200 154.1068ms
+INFO: 2026/04/22 10:54:06 main.go:307: Список стран отправлен
+INFO: 2026/04/22 10:54:06 middleware.go:14: GET /api/v1/countries 200 508.1µs
+INFO: 2026/04/22 10:54:53 main.go:98: Пользователь зарегистрирован: beka5@example.com
+INFO: 2026/04/22 10:54:53 middleware.go:14: POST /api/v1/auth/signup 201 109.8257ms
+INFO: 2026/04/22 10:54:59 main.go:128: Пользователь вошёл: beka5@example.com
+INFO: 2026/04/22 10:54:59 middleware.go:14: POST /api/v1/auth/signin 200 113.3945ms
+INFO: 2026/04/22 10:55:03 main.go:159: Список фильмов отправлен
+INFO: 2026/04/22 10:55:03 middleware.go:14: GET /api/v1/films 200 12.0827ms
+INFO: 2026/04/22 10:55:22 main.go:175: Фильм найден: Inception
+INFO: 2026/04/22 10:55:22 middleware.go:14: GET /api/v1/films/1 200 2.0361ms
+INFO: 2026/04/22 10:55:27 main.go:210: Отзывы по фильму отправлены
+INFO: 2026/04/22 10:55:27 middleware.go:14: GET /api/v1/films/1/reviews 200 4.5974ms
+INFO: 2026/04/22 10:55:32 main.go:336: Список категорий отправлен
+INFO: 2026/04/22 10:55:32 middleware.go:14: GET /api/v1/categories 200 4.2555ms
+INFO: 2026/04/22 10:55:36 main.go:307: Список стран отправлен
+INFO: 2026/04/22 10:55:36 middleware.go:14: GET /api/v1/countries 200 1.1621ms
+INFO: 2026/04/22 10:55:45 main.go:360: Список гендеров отправлен
+INFO: 2026/04/22 10:55:45 middleware.go:14: GET /api/v1/genders 200 1.7724ms
+INFO: 2026/04/22 10:55:54 main.go:233: Отзыв добавлен пользователем: 1
+INFO: 2026/04/22 10:55:54 middleware.go:14: POST /api/v1/users/1/reviews 201 3.0281ms
+INFO: 2026/04/22 10:55:59 main.go:260: Рейтинги пользователя отправлены: 1
+INFO: 2026/04/22 10:55:59 middleware.go:14: GET /api/v1/users/1/ratings 200 12.7095ms
+INFO: 2026/04/22 10:56:07 main.go:281: Рейтинг добавлен пользователем: 1
+INFO: 2026/04/22 10:56:07 middleware.go:14: POST /api/v1/users/1/ratings 201 10.0548ms
+INFO: 2026/04/22 10:56:20 main.go:233: Отзыв добавлен пользователем: 2
+INFO: 2026/04/22 10:56:20 middleware.go:14: POST /api/v1/users/2/reviews 201 10.928ms
