@@ -39,3 +39,4 @@ INFO: 2026/04/22 10:56:07 main.go:281: Рейтинг добавлен поль�
 INFO: 2026/04/22 10:56:07 middleware.go:14: POST /api/v1/users/1/ratings 201 10.0548ms
 INFO: 2026/04/22 10:56:20 main.go:233: Отзыв добавлен пользователем: 2
 INFO: 2026/04/22 10:56:20 middleware.go:14: POST /api/v1/users/2/reviews 201 10.928ms
+INFO: 2026/04/22 15:37:06 main.go:73: Сервер запущен на порту 8080
